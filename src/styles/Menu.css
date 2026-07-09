@@ -1,0 +1,188 @@
+.complete-menu{
+
+min-height:100vh;
+
+padding:160px 8% 80px;
+
+background:#fff4e8;
+
+font-family:Georgia,serif;
+
+}
+
+
+/* HEADER */
+
+.menu-top{
+
+text-align:center;
+
+margin-bottom:80px;
+
+}
+
+
+.menu-top p{
+
+color:#8b1e2d;
+
+letter-spacing:4px;
+
+font-weight:bold;
+
+}
+
+
+.menu-top h1{
+
+font-size:70px;
+
+color:#b11226;
+
+}
+
+
+/* TWO COLUMN */
+
+.menu-content{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:90px;
+
+}
+
+
+/* CATEGORY */
+
+.menu-category{
+
+margin-bottom:70px;
+
+}
+
+
+.menu-category h2{
+
+font-size:32px;
+
+color:#b11226;
+
+border-bottom:2px solid #b11226;
+
+padding-bottom:15px;
+
+margin-bottom:40px;
+
+}
+
+
+/* ITEM */
+
+.menu-row{
+
+margin-bottom:28px;
+
+}
+
+
+.dish{
+
+width:100%;
+
+}
+
+
+.dish-line{
+
+display:flex;
+
+align-items:center;
+
+width:100%;
+
+}
+
+
+/* NAME */
+
+.dish-line h3{
+
+font-size:20px;
+
+font-weight:900;
+
+color:#111;
+
+margin:0;
+
+white-space:nowrap;
+
+}
+
+
+/* DOTS BETWEEN */
+
+.dish-line .dots{
+
+flex:1;
+
+height:1px;
+
+border-bottom:2px dotted #555;
+
+margin:0 12px;
+
+}
+
+
+/* PRICE */
+
+.dish-line h4{
+
+font-size:20px;
+
+font-weight:bold;
+
+color:#b11226;
+
+margin:0;
+
+white-space:nowrap;
+
+}
+
+
+/* DESCRIPTION */
+
+.dish p{
+
+font-size:15px;
+
+margin-top:8px;
+
+color:#333;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.menu-content{
+
+grid-template-columns:1fr;
+
+}
+
+
+.menu-top h1{
+
+font-size:45px;
+
+}
+
+}

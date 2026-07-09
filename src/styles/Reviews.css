@@ -1,0 +1,50 @@
+.reviews{
+
+padding:120px 8%;
+
+background:#f7efe3;
+
+text-align:center;
+
+}
+
+
+.review-small{
+
+letter-spacing:5px;
+
+font-weight:bold;
+
+color:#8b1e2d;
+
+}
+
+
+.reviews h1{
+
+font-size:60px;
+
+color:#6b1d28;
+
+margin:20px 0 60px;
+
+}
+
+
+.google-review-box{
+
+max-width:1300px;
+
+margin:auto;
+
+padding:20px;
+
+border-radius:30px;
+
+background:white;
+
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.15);
+
+}
